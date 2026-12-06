@@ -5,7 +5,7 @@ name = "Yellow"
 description.en = "Content management system for simple website"
 description.fr = "Système de gestion de contenu pour un site simple"
 
-version = "2026.10.23~ynh1"
+version = "2026.12.05~ynh1"
 
 maintainers = []
 
@@ -14,7 +14,7 @@ license = "GPL-2.0-only"
 website = "https://datenstrom.se/yellow/"
 demo = "https://datenstrom.se/yellow/demo/"
 admindoc = "https://datenstrom.se/yellow/help/"
-code = "https://github.com/datenstrom/yellow/"
+code = "https://github.com/annaesvensson/yellow"
 
 [integration]
 yunohost = ">= 12.1.40"
@@ -43,9 +43,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/datenstrom/yellow/archive/51636a7ba2fe3f04eb3328aa601326cc758fd83c.tar.gz"
-        sha256 = "7e8ce77ae041c1ded5a009247aaeb2f313aab7c11f1b2411b437c912444d2965"
-        autoupdate.upstream = "https://github.com/datenstrom/yellow"
+        url = "https://github.com/annaesvensson/yellow/archive/776e3d98588313165142a7a0086d859bb2ec8e21.tar.gz"
+        sha256 = "01a8cb6c9a3634d46d1e6d1e6c2a8febe60e9df9c1cb38dccc794663ca3f6a89"
         autoupdate.strategy = "latest_github_commit"
 
     [resources.system_user]
