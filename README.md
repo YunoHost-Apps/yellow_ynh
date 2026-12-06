@@ -12,7 +12,7 @@ Content management system for simple website
 
 [![🌐 Official app website](https://img.shields.io/badge/Official_app_website-darkgreen?style=for-the-badge)](https://datenstrom.se/yellow/)
 [![App Demo](https://img.shields.io/badge/App_Demo-blue?style=for-the-badge)](https://datenstrom.se/yellow/demo/)
-[![Version: 2026.10.18~ynh1](https://img.shields.io/badge/Version-2026.10.18~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/yellow/)
+[![Version: 2026.12.05~ynh1](https://img.shields.io/badge/Version-2026.12.05~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/yellow/)
 
 <div align="center">
 <a href="https://apps.yunohost.org/app/yellow"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_more_info_on_the_appstore.svg"/></a>
@@ -27,7 +27,7 @@ Content management system for simple website
 
 [![Automatic tests level](https://apps.yunohost.org/badge/cilevel/yellow)](https://ci-apps.yunohost.org/ci/apps/yellow/)
 
-🛠️ Upstream Yellow repository: <https://github.com/datenstrom/yellow/>
+🛠️ Upstream Yellow repository: <https://github.com/annaesvensson/yellow>
 
 Pull request are welcome and should target the [`testing` branch](https://github.com/YunoHost-Apps/yellow_ynh/tree/testing).
 
