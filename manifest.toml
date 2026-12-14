@@ -5,7 +5,7 @@ name = "Yellow"
 description.en = "Content management system for simple website"
 description.fr = "Système de gestion de contenu pour un site simple"
 
-version = "2026.12.05~ynh1"
+version = "2026.12.12~ynh1"
 
 maintainers = []
 
@@ -43,8 +43,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/annaesvensson/yellow/archive/776e3d98588313165142a7a0086d859bb2ec8e21.tar.gz"
-        sha256 = "01a8cb6c9a3634d46d1e6d1e6c2a8febe60e9df9c1cb38dccc794663ca3f6a89"
+        url = "https://github.com/annaesvensson/yellow/archive/d93ccd3b8d9e5994e255b91bb57689ae3b9c64fc.tar.gz"
+        sha256 = "c5aaa4bf0475e9ee488f41df72e0f7b26af1b4ba28c4867e4b8cbd14d75c6d1a"
         autoupdate.strategy = "latest_github_commit"
 
     [resources.system_user]
